@@ -1,0 +1,40 @@
+{
+  "audit_version": "1.1.0",
+  "review_date": "2026-12-03",
+  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2025/file/a4ca07aa108036f80cbb5b82285fd4b1-Paper-Conference.pdf",
+  "comparison_source": "https://arxiv.org/html/2501.00663v1",
+  "prior_versions": [
+    "2404.08819v3",
+    "2411.12537v1",
+    "2411.12537v5",
+    "2510.09551v1",
+    "2310.07923v5",
+    "2407.04620v4"
+  ],
+  "implementation": {
+    "repository": "lucidrains/titans-pytorch",
+    "official": false,
+    "commit": "35a549f137548d48aecc26e33c6f8a34a6efc97c",
+    "file": "titans_pytorch/neural_memory.py",
+    "git_blob_sha": "8e77df28122a06ae5676c0bc0d20f43cad954de4",
+    "method": "static source inspection via connected GitHub; not executed"
+  },
+  "source_pdf_sha256": null,
+  "source_pdf_hash_limitation": "Source PDFs inspected through web reader, not byte-downloaded or redistributed. SHA256SUMS covers audit artifacts only.",
+  "original_model_training_reproduced": false,
+  "novelty_claim": false,
+  "third_party_copies_included": false,
+  "github_published": false,
+  "successor_sources": [
+    "2611.23648v1",
+    "2510.09551v1",
+    "2504.13173v1"
+  ],
+  "stability_prior_art": "1408.3595v7",
+  "historical_expressivity_only": true,
+  "original_archive": {
+    "path": "history/Titans-Memory-Dynamics-Audit-v1.0.0.zip",
+    "sha256": "e1c4f1205fd2dfe00af4e6af5f8c2784a43d96247f92a47249fabf544d6301bd"
+  },
+  "implementation_note": "Static implementation inspection inherited from v1.0.0, not re-executed or evidence of trained original dynamics."
+}

@@ -1,0 +1,8 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.4",
+  "matplotlib": "3.11.2",
+  "reportlab": "4.5.1",
+  "pymupdf": "2.1"
+}

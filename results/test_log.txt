@@ -1,0 +1,42 @@
+test_boundary (test_audit.AuditTests.test_boundary) ... ok
+test_chunk_counterexample_exact (test_audit.AuditTests.test_chunk_counterexample_exact) ... ok
+test_chunk_one_matches_sequential (test_audit.AuditTests.test_chunk_one_matches_sequential) ... ok
+test_eigen_example_and_loss_control (test_audit.AuditTests.test_eigen_example_and_loss_control) ... ok
+test_endpoint (test_audit.AuditTests.test_endpoint) ... ok
+test_jacobian_finite_difference (test_audit.AuditTests.test_jacobian_finite_difference) ... ok
+test_jury_grid (test_audit.AuditTests.test_jury_grid) ... ok
+test_left_weights_wrong_even_square (test_audit.AuditTests.test_left_weights_wrong_even_square) ... ok
+test_matrix_rectangular (test_audit.AuditTests.test_matrix_rectangular) ... ok
+test_reset_counterexample_exact (test_audit.AuditTests.test_reset_counterexample_exact) ... ok
+test_reset_positive_control_and_stale_momentum (test_audit.AuditTests.test_reset_positive_control_and_stale_momentum) ... ok
+test_switched_product (test_audit.AuditTests.test_switched_product) ... ok
+test_unrolling_zero_decay_multichunk (test_audit.AuditTests.test_unrolling_zero_decay_multichunk) ... ok
+test_Taylor_bound (test_chunk_stability.ChunkTests.test_Taylor_bound) ... ok
+test_affine_target_exact (test_chunk_stability.ChunkTests.test_affine_target_exact) ... ok
+test_certificate_continuum_numerical_control (test_chunk_stability.ChunkTests.test_certificate_continuum_numerical_control) ... ok
+test_chunk_length_monotonic_threshold (test_chunk_stability.ChunkTests.test_chunk_length_monotonic_threshold) ... ok
+test_clipped_innovation_bound (test_chunk_stability.ChunkTests.test_clipped_innovation_bound) ... ok
+test_determinant_identity_exact (test_chunk_stability.ChunkTests.test_determinant_identity_exact) ... ok
+test_exact_common_certificate (test_chunk_stability.ChunkTests.test_exact_common_certificate) ... ok
+test_exact_frozen_map_grid (test_chunk_stability.ChunkTests.test_exact_frozen_map_grid) ... ok
+test_frozen_jury_grid (test_chunk_stability.ChunkTests.test_frozen_jury_grid) ... ok
+test_full_persistence_not_strictly_stable (test_chunk_stability.ChunkTests.test_full_persistence_not_strictly_stable) ... ok
+test_lift_noncommuting_hessians_and_zero_retention (test_chunk_stability.ChunkTests.test_lift_noncommuting_hessians_and_zero_retention) ... ok
+test_lyapunov_solution_independent_residual (test_chunk_stability.ChunkTests.test_lyapunov_solution_independent_residual) ... ok
+test_no_momentum_exact_threshold (test_chunk_stability.ChunkTests.test_no_momentum_exact_threshold) ... ok
+test_no_retention_and_no_decay (test_chunk_stability.ChunkTests.test_no_retention_and_no_decay) ... ok
+test_normalization_rescaling (test_chunk_stability.ChunkTests.test_normalization_rescaling) ... ok
+test_one_token_coincides (test_chunk_stability.ChunkTests.test_one_token_coincides) ... ok
+test_original_momentum_unroll_exact (test_chunk_stability.ChunkTests.test_original_momentum_unroll_exact) ... ok
+test_rotating_hessians_common_norm (test_chunk_stability.ChunkTests.test_rotating_hessians_common_norm) ... ok
+test_sequential_power (test_chunk_stability.ChunkTests.test_sequential_power) ... ok
+test_sequential_stable_frozen_unstable (test_chunk_stability.ChunkTests.test_sequential_stable_frozen_unstable) ... ok
+test_state_dependent_gate_jacobian (test_chunk_stability.ChunkTests.test_state_dependent_gate_jacobian) ... ok
+test_strict_factors_need_not_vanish (test_chunk_stability.ChunkTests.test_strict_factors_need_not_vanish) ... ok
+test_variable_spectral_bound (test_chunk_stability.ChunkTests.test_variable_spectral_bound) ... ok
+test_zero_retention_momentum (test_chunk_stability.ChunkTests.test_zero_retention_momentum) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.591s
+
+OK

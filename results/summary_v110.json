@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic quadratics only",
+  "grid_rows": 2916,
+  "certified_boundary_rate": 0.5,
+  "certificate_exact_rational": true,
+  "legacy_archive_sha256": "e1c4f1205fd2dfe00af4e6af5f8c2784a43d96247f92a47249fabf544d6301bd",
+  "new_claims_of_trained_Titans_instability": false
+}
